@@ -1,0 +1,6 @@
+{
+  "name": "Lê Minh Anh — Portfolio Khoa học Môi trường",
+  "description": "Hồ sơ học thuật và dự án nghiên cứu Khoa học Môi trường: tài nguyên nước, GIS, kiểm kê khí nhà kính, kỹ năng thực địa và biểu đồ tác động môi trường.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
